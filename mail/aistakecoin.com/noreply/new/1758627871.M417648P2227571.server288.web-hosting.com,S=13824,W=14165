@@ -1,0 +1,341 @@
+Return-Path: <>
+Delivered-To: noreply@aistakecoin.com
+Received: from server288.web-hosting.com
+	by server288.web-hosting.com with LMTP
+	id WCZ9GB+I0mhz/SEA+6V35w
+	(envelope-from <>)
+	for <noreply@aistakecoin.com>; Tue, 23 Sep 2025 07:44:31 -0400
+Return-path: <>
+Envelope-to: noreply@aistakecoin.com
+Delivery-date: Tue, 23 Sep 2025 07:44:31 -0400
+Received: from [198.54.122.200] (port=52911 helo=asp-relay-shared.jellyfish.systems)
+	by server288.web-hosting.com with esmtps  (TLS1.3) tls TLS_AES_256_GCM_SHA384
+	(Exim 4.98.2)
+	id 1v11Rg-0000000A4zY-0BLT
+	for noreply@aistakecoin.com;
+	Tue, 23 Sep 2025 07:44:31 -0400
+Authentication-Results: asp-relay-shared.jellyfish.systems;
+	dkim=none;
+	dmarc=pass (policy=none) header.from=shared.jellyfish.systems;
+	spf=pass (asp-relay-shared.jellyfish.systems: domain of out-06.shared.jellyfish.systems designates 63.250.43.90 as permitted sender) smtp.helo=out-06.shared.jellyfish.systems
+Received: from out-06.shared.jellyfish.systems (out-06.shared.jellyfish.systems [63.250.43.90])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature RSA-PSS (2048 bits) server-digest SHA256)
+	(No client certificate requested)
+	by asp-relay-shared.jellyfish.systems (Postfix) with ESMTPS id 4cWJ6k4B7Hz55bs
+	for <noreply@aistakecoin.com>; Tue, 23 Sep 2025 11:44:30 +0000 (UTC)
+Received: by shared.jellyfish.systems (Postfix)
+	id 4cWJ6k3tLFz31Pk; Tue, 23 Sep 2025 11:44:30 +0000 (UTC)
+Date: Tue, 23 Sep 2025 11:44:30 +0000 (UTC)
+From: Mail Delivery System <MAILER-DAEMON@shared.jellyfish.systems>
+Subject: Undelivered Mail Returned to Sender
+To: noreply@aistakecoin.com
+Auto-Submitted: auto-replied
+MIME-Version: 1.0
+Content-Type: multipart/report; report-type=delivery-status;
+	boundary="4cWJ6j5P5cz31Jt.1758627870/shared.jellyfish.systems"
+Content-Transfer-Encoding: 8bit
+Message-Id: <4cWJ6k3tLFz31Pk@shared.jellyfish.systems>
+
+This is a MIME-encapsulated message.
+
+--4cWJ6j5P5cz31Jt.1758627870/shared.jellyfish.systems
+Content-Description: Notification
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+This is the mail system at host shared.jellyfish.systems.
+
+I'm sorry to have to inform you that your message could not
+be delivered to one or more recipients. It's attached below.
+
+For further assistance, please send mail to postmaster.
+
+If you do so, please include this problem report. You can
+delete your own text from the attached returned message.
+
+                   The mail system
+
+<stakecoin88445@gmail.com>: host gmail-smtp-in.l.google.com[64.233.185.26]
+    said: 550-5.1.1 The email account that you tried to reach does not exist.
+    Please try 550-5.1.1 double-checking the recipient's email address for
+    typos or 550-5.1.1 unnecessary spaces. For more information, go to 550
+    5.1.1  https://support.google.com/mail/?p=NoSuchUser
+    00721157ae682-75604787de0si13427407b3.649 - gsmtp (in reply to RCPT TO
+    command)
+
+--4cWJ6j5P5cz31Jt.1758627870/shared.jellyfish.systems
+Content-Description: Delivery report
+Content-Type: message/delivery-status
+
+Reporting-MTA: dns; shared.jellyfish.systems
+X-Postfix-Queue-ID: 4cWJ6j5P5cz31Jt
+X-Postfix-Sender: rfc822; noreply@aistakecoin.com
+Arrival-Date: Tue, 23 Sep 2025 11:44:29 +0000 (UTC)
+
+Final-Recipient: rfc822; stakecoin88445@gmail.com
+Original-Recipient: rfc822;stakecoin88445@gmail.com
+Action: failed
+Status: 5.1.1
+Remote-MTA: dns; gmail-smtp-in.l.google.com
+Diagnostic-Code: smtp; 550-5.1.1 The email account that you tried to reach does
+    not exist. Please try 550-5.1.1 double-checking the recipient's email
+    address for typos or 550-5.1.1 unnecessary spaces. For more information, go
+    to 550 5.1.1  https://support.google.com/mail/?p=NoSuchUser
+    00721157ae682-75604787de0si13427407b3.649 - gsmtp
+
+--4cWJ6j5P5cz31Jt.1758627870/shared.jellyfish.systems
+Content-Description: Undelivered Message
+Content-Type: message/rfc822
+Content-Transfer-Encoding: 8bit
+
+Return-Path: <noreply@aistakecoin.com>
+NC-Service-Type: out-shared
+Received: from prod-lbout-phx.jellyfish.systems (unknown [162.0.232.160])
+	by shared.jellyfish.systems (Postfix) with ESMTPA id 4cWJ6j5P5cz31Jt
+	for <stakecoin88445@gmail.com>; Tue, 23 Sep 2025 11:44:29 +0000 (UTC)
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed;
+	d=aistakecoin.com; s=default; h=Content-Type:Date:MIME-Version:Message-ID:
+	Subject:To:From:Sender:Reply-To:Cc:Content-Transfer-Encoding:Content-ID:
+	Content-Description:Resent-Date:Resent-From:Resent-Sender:Resent-To:Resent-Cc
+	:Resent-Message-ID:In-Reply-To:References:List-Id:List-Help:List-Unsubscribe:
+	List-Subscribe:List-Post:List-Owner:List-Archive;
+	bh=oKKAj4xUfzB31grS/jhXL8OmLMpdDhL+bbXTLH1sV10=; b=VsiaT6W1gE3TEMIdu8GFZfD0Zf
+	rkc9rPk4iN3VTp9SQkm6PvcirS0XregZ/5SNLiV9EeSFpm8OQtomkUORn6i0SBag5RWPkI2BA5Bl7
+	ak7El/wI4vNnQt0b1Jr1ENFa0NGWtbJf/xWv2FXM+vvZJGqDR5kicuevky12jYMudjNK3s7x68Sr4
+	CY7NypbaOdmckKcZmEjJbe4jtvG6tOKsmfgScq/Crk4feKW7h9qRW7OhXdrBu7LymB3ceTpl1DpGE
+	R6TZqoTIlD9FnCavDGoPzdtGuJCjfHT/oz5wwqjYvvHWMXZZltbwZj+uReJhBqVn9PcLq15Egf4p8
+	sQxxmEYw==;
+Received: from aistwlcf (helo=[127.0.0.1])
+	by server288.web-hosting.com with local-smtp (Exim 4.98.2)
+	(envelope-from <noreply@aistakecoin.com>)
+	id 1v11Rd-0000000A4yI-20Xo
+	for stakecoin88445@gmail.com;
+	Tue, 23 Sep 2025 07:44:29 -0400
+From: AI Stake Coin <noreply@aistakecoin.com>
+To: stakecoin88445@gmail.com
+Subject: Your Password is reseted on AI Stake Coin
+Message-ID: <49c741b710eb2ce357e842f3882fbe8f@aistakecoin.com>
+MIME-Version: 1.0
+Date: Tue, 23 Sep 2025 11:44:29 +0000
+Content-Type: multipart/alternative; boundary=Qg1aMmAJ
+X-From-Rewrite: unmodified, already matched
+X-Rspamd-Queue-Id: 4cWJ6j5P5cz31Jt
+
+--Qg1aMmAJ
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+AI Stake Coin: https://aistakecoin.com
+
+# Hi, Parveen
+
+We are reset=
+ your login password as per your requested via support.
+
+Your New Passw=
+ord is : 0FLWYJls5DBYflg
+
+Click to Login: https://aistakecoin.com/login=
+
+
+----
+Best Regards, AI Stake Coin
+
+=C2=A9 2025 AI Stake Coin. Al=
+l rights reserved.
+
+--Qg1aMmAJ
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.=
+w3.org/1999/xhtml">
+<head>
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: bord=
+er-box; background-color: #eaf3fc; color: #526283; height: 100%; hyphens: a=
+uto; line-height: 1.4; margin: 0; -moz-hyphens: auto; -ms-word-break: break=
+-all; width: 100% !important; -webkit-hyphens: auto; -webkit-text-size-adju=
+st: none; word-break: break-word;">
+<style>
+@media only screen and (max-width: 600px) {
+.inner-body {
+width: 100% !important;
+}
+
+.footer {
+width: 100% !important;
+}
+}
+@media only screen and (max-width: 500px) {
+.button {
+width: 100% !important;
+}
+}
+</style>
+<table class=3D"wrapper" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"=
+ style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-bo=
+x; background-color: #eaf3fc; margin: 0; padding: 0; width: 100%; -premaile=
+r-cellpadding: 0; -premailer-cellspacing: 0; -premailer-width: 100%;">
+<tr>
+<td align=3D"center" style=3D"font-family: Avenir, Helvetica, sans-serif; b=
+ox-sizing: border-box;">
+<table class=3D"content" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"=
+ style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-bo=
+x; margin: 0; padding: 0; width: 100%; -premailer-cellpadding: 0; -premaile=
+r-cellspacing: 0; -premailer-width: 100%;">
+<tr>
+<td class=3D"header" style=3D"font-family: Avenir, Helvetica, sans-serif; b=
+ox-sizing: border-box; padding: 20px 0 0 0; text-align: center;">
+<a href=3D"https://aistakecoin.com" style=3D"font-family: Avenir, Helvetica=
+, sans-serif; box-sizing: border-box; color: #2b56f5; font-size: 45px; font=
+-weight: bold; text-decoration: none; text-shadow: 0 1px 0 white;">
+<img height=3D"50" src=3D"https://aistakecoin.com/images/logo-mail.png" alt=
+=3D"AI Stake Coin" style=3D"font-family: Avenir, Helvetica, sans-serif; box=
+-sizing: border-box; max-width: 100%; border: none; max-height: 75px;">
+</a>
+</td>
+</tr>
+<tr>
+<td class=3D"body" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-box; bac=
+kground-color: transparent; border-bottom: 1px solid #EDEFF2; border-top: 1=
+px solid #EDEFF2; margin: 0; padding: 0; width: 100%; -premailer-cellpaddin=
+g: 0; -premailer-cellspacing: 0; -premailer-width: 100%;">
+<table class=3D"inner-body" align=3D"center" width=3D"570" cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"font-family: Avenir, Helvetica, sans-serif; bo=
+x-sizing: border-box; background-color: transparent; margin: 0 auto; paddin=
+g: 0; width: 620px; -premailer-cellpadding: 0; -premailer-cellspacing: 0; -=
+premailer-width: 620px;">
+<tr>
+<td class=3D"content-cell" style=3D"font-family: Avenir, Helvetica, sans-se=
+rif; box-sizing: border-box; padding: 20px 10px;">
+<table class=3D"panel" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"font-family: Avenir, Helvetica, sans-serif; b=
+ox-sizing: border-box; text-align: center; margin: 0 0 11px;">
+<tr>
+<td=
+ class=3D"panel-content " style=3D"font-family: Avenir, Helvetica, sans-ser=
+if; box-sizing: border-box; text-align: center; background-color: #ffffff; =
+border-bottom: 4px solid #16a2fd; padding: 25px 20px;">
+<table width=3D"1=
+00%" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"fon=
+t-family: Avenir, Helvetica, sans-serif; box-sizing: border-box;">
+<tr>=
+
+<td class=3D"panel-item" style=3D"font-family: Avenir, Helvetica, sans-s=
+erif; box-sizing: border-box; padding: 0;">
+<h1 style=3D"font-family: Ave=
+nir, Helvetica, sans-serif; box-sizing: border-box; color: #2F3133; font-si=
+ze: 19px; font-weight: bold; margin-top: 0; text-align: left;">Hi, Parveen<=
+/h1>
+<p style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: =
+border-box; color: #74787E; font-size: 16px; line-height: 1.5em; margin-top=
+: 0; text-align: left;">We are reset your login password as per your reques=
+ted via support.</p>
+<p style=3D"font-family: Avenir, Helvetica, sans-ser=
+if; box-sizing: border-box; color: #74787E; font-size: 16px; line-height: 1=
+.5em; margin-top: 0; text-align: left;">Your New Password is : <strong styl=
+e=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-box;">0=
+FLWYJls5DBYflg<strong style=3D"font-family: Avenir, Helvetica, sans-serif; =
+box-sizing: border-box;"></strong></strong></p>
+<table class=3D"action" a=
+lign=3D"center" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D=
+"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-box; margin=
+: 30px auto; padding: 0; text-align: center; width: 100%; -premailer-cellpa=
+dding: 0; -premailer-cellspacing: 0; -premailer-width: 100%;">
+<tr>
+<td=
+ align=3D"center" style=3D"font-family: Avenir, Helvetica, sans-serif; box-=
+sizing: border-box;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"font-family: Avenir, Helvetica, sans-serif; bo=
+x-sizing: border-box;">
+<tr>
+<td align=3D"center" style=3D"font-family:=
+ Avenir, Helvetica, sans-serif; box-sizing: border-box;">
+<table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"font-family: Avenir, He=
+lvetica, sans-serif; box-sizing: border-box;">
+<tr>
+<td style=3D"font-f=
+amily: Avenir, Helvetica, sans-serif; box-sizing: border-box;">
+<a href=
+=3D"https://aistakecoin.com/login" class=3D"button button-primary" target=
+=3D"_blank" style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing=
+: border-box; border-radius: 3px; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.16)=
+; color: #FFF; display: inline-block; text-decoration: none; -webkit-text-s=
+ize-adjust: none; background-color: #16a1fd; border-top: 10px solid #16a1fd=
+; border-right: 18px solid #16a1fd; border-bottom: 10px solid #16a1fd; bord=
+er-left: 18px solid #16a1fd;">Click to Login</a>
+</td>
+</tr>
+</table>=
+
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<hr style=3D"font-=
+family: Avenir, Helvetica, sans-serif; box-sizing: border-box;">
+<p style=
+=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-box; col=
+or: #74787E; font-size: 16px; line-height: 1.5em; margin-top: 0; text-align=
+: left; margin-bottom: 0; padding-bottom: 0;">Best Regards, <br>AI Stake Co=
+in</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border=
+-box;">
+<table class=3D"footer" align=3D"center" width=3D"620" cellpadding=3D"0" ce=
+llspacing=3D"0" style=3D"font-family: Avenir, Helvetica, sans-serif; box-si=
+zing: border-box; margin: 0 auto; padding: 0; text-align: center; width: 62=
+0px; -premailer-cellpadding: 0; -premailer-cellspacing: 0; -premailer-width=
+: 620px;">
+<tr>
+<td class=3D"content-cell" align=3D"center" style=3D"font-family: Avenir, H=
+elvetica, sans-serif; box-sizing: border-box; padding: 20px 10px;">
+<p style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-=
+box; line-height: 1.5em; margin-top: 0; color: #526283; font-size: 12px; te=
+xt-align: center;">Copyright =C2=A9 2025 AI Stake Coin. All Right Reserved.=
+</p>
+
+<ul class=3D"social" style=3D"font-family: Avenir, Helvetica, sans-serif; b=
+ox-sizing: border-box; line-height: 1.4; margin: 10px -4px 0; padding: 0; t=
+ext-align: center;">
+</ul>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>
+--Qg1aMmAJ--
+
+
+--4cWJ6j5P5cz31Jt.1758627870/shared.jellyfish.systems--

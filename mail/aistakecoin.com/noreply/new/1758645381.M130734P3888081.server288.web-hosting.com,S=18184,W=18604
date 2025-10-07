@@ -1,0 +1,420 @@
+Return-Path: <>
+Delivered-To: noreply@aistakecoin.com
+Received: from server288.web-hosting.com
+	by server288.web-hosting.com with LMTP
+	id mPNJB4XM0mjRUzsA+6V35w
+	(envelope-from <>)
+	for <noreply@aistakecoin.com>; Tue, 23 Sep 2025 12:36:21 -0400
+Return-path: <>
+Envelope-to: noreply@aistakecoin.com
+Delivery-date: Tue, 23 Sep 2025 12:36:21 -0400
+Received: from [198.54.122.200] (port=52231 helo=asp-relay-shared.jellyfish.systems)
+	by server288.web-hosting.com with esmtps  (TLS1.3) tls TLS_AES_256_GCM_SHA384
+	(Exim 4.98.2)
+	id 1v1605-0000000H5J5-39bM
+	for noreply@aistakecoin.com;
+	Tue, 23 Sep 2025 12:36:20 -0400
+Authentication-Results: asp-relay-shared.jellyfish.systems;
+	dkim=none;
+	spf=pass (asp-relay-shared.jellyfish.systems: domain of out-10.shared.jellyfish.systems designates 63.250.43.84 as permitted sender) smtp.helo=out-10.shared.jellyfish.systems;
+	dmarc=pass (policy=none) header.from=shared.jellyfish.systems
+Received: from out-10.shared.jellyfish.systems (out-10.shared.jellyfish.systems [63.250.43.84])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature RSA-PSS (2048 bits) server-digest SHA256)
+	(No client certificate requested)
+	by asp-relay-shared.jellyfish.systems (Postfix) with ESMTPS id 4cWQbM1wgKz27qX
+	for <noreply@aistakecoin.com>; Tue, 23 Sep 2025 16:36:15 +0000 (UTC)
+Received: by shared.jellyfish.systems (Postfix)
+	id 4cWQbM142HzHtgH; Tue, 23 Sep 2025 16:36:15 +0000 (UTC)
+Date: Tue, 23 Sep 2025 16:36:15 +0000 (UTC)
+From: Mail Delivery System <MAILER-DAEMON@shared.jellyfish.systems>
+Subject: Undelivered Mail Returned to Sender
+To: noreply@aistakecoin.com
+Auto-Submitted: auto-replied
+MIME-Version: 1.0
+Content-Type: multipart/report; report-type=delivery-status;
+	boundary="4cWQbK0yfwzHsG7.1758645375/shared.jellyfish.systems"
+Content-Transfer-Encoding: 8bit
+Message-Id: <4cWQbM142HzHtgH@shared.jellyfish.systems>
+
+This is a MIME-encapsulated message.
+
+--4cWQbK0yfwzHsG7.1758645375/shared.jellyfish.systems
+Content-Description: Notification
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+This is the mail system at host shared.jellyfish.systems.
+
+I'm sorry to have to inform you that your message could not
+be delivered to one or more recipients. It's attached below.
+
+For further assistance, please send mail to postmaster.
+
+If you do so, please include this problem report. You can
+delete your own text from the attached returned message.
+
+                   The mail system
+
+<vikram19951105@gmail.com>: host gmail-smtp-in.l.google.com[172.253.124.27]
+    said: 550-5.1.1 The email account that you tried to reach does not exist.
+    Please try 550-5.1.1 double-checking the recipient's email address for
+    typos or 550-5.1.1 unnecessary spaces. For more information, go to 550
+    5.1.1  https://support.google.com/mail/?p=NoSuchUser
+    00721157ae682-75dcdd58409si1720757b3.155 - gsmtp (in reply to RCPT TO
+    command)
+
+--4cWQbK0yfwzHsG7.1758645375/shared.jellyfish.systems
+Content-Description: Delivery report
+Content-Type: message/delivery-status
+
+Reporting-MTA: dns; shared.jellyfish.systems
+X-Postfix-Queue-ID: 4cWQbK0yfwzHsG7
+X-Postfix-Sender: rfc822; noreply@aistakecoin.com
+Arrival-Date: Tue, 23 Sep 2025 16:36:13 +0000 (UTC)
+
+Final-Recipient: rfc822; vikram19951105@gmail.com
+Original-Recipient: rfc822;vikram19951105@gmail.com
+Action: failed
+Status: 5.1.1
+Remote-MTA: dns; gmail-smtp-in.l.google.com
+Diagnostic-Code: smtp; 550-5.1.1 The email account that you tried to reach does
+    not exist. Please try 550-5.1.1 double-checking the recipient's email
+    address for typos or 550-5.1.1 unnecessary spaces. For more information, go
+    to 550 5.1.1  https://support.google.com/mail/?p=NoSuchUser
+    00721157ae682-75dcdd58409si1720757b3.155 - gsmtp
+
+--4cWQbK0yfwzHsG7.1758645375/shared.jellyfish.systems
+Content-Description: Undelivered Message
+Content-Type: message/rfc822
+Content-Transfer-Encoding: 8bit
+
+Return-Path: <noreply@aistakecoin.com>
+NC-Service-Type: out-shared
+Received: from prod-lbout-phx.jellyfish.systems (unknown [162.0.232.160])
+	by shared.jellyfish.systems (Postfix) with ESMTPA id 4cWQbK0yfwzHsG7
+	for <vikram19951105@gmail.com>; Tue, 23 Sep 2025 16:36:13 +0000 (UTC)
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed;
+	d=aistakecoin.com; s=default; h=Content-Type:Date:MIME-Version:Message-ID:
+	Subject:To:From:Sender:Reply-To:Cc:Content-Transfer-Encoding:Content-ID:
+	Content-Description:Resent-Date:Resent-From:Resent-Sender:Resent-To:Resent-Cc
+	:Resent-Message-ID:In-Reply-To:References:List-Id:List-Help:List-Unsubscribe:
+	List-Subscribe:List-Post:List-Owner:List-Archive;
+	bh=x7XMBvufiMwxC1rlFgVphK1W8OyHIZsEKKfhEZsLcVw=; b=F+16GC4cyqaOvkV1OdVBABrame
+	i1qyG859x0OA/yatIaWh4YnLNe05M5nk4L632DZewbQjFh5uKosVrEjoJHHvfqb9gn7rEyiaLWd3s
+	yAr4fWZMIw1Kgc0MLVoU4pyr0EoPtFkVthnbyUxwoweCFK33rRkwbm4CfHQQPbO5BzfsHfSI3nRDf
+	l0m6IzfhlG0CUylK4OchbXK2GXj1rePmMrOUve1lOyjc/wT76q6XgabBA0BvwrEXuxxEw8NScBtpO
+	fyLADCSVl10WTvNiijACUS4hmUKL94Dj7tuvwP6pusw9uxad3rrxrYH2bpsvxvDBn6HJ6zxKtRC6T
+	wJnd3V6w==;
+Received: from aistwlcf (helo=[127.0.0.1])
+	by server288.web-hosting.com with local-smtp (Exim 4.98.2)
+	(envelope-from <noreply@aistakecoin.com>)
+	id 1v15zw-0000000H56I-3TBS
+	for vikram19951105@gmail.com;
+	Tue, 23 Sep 2025 12:36:12 -0400
+From: AI Stake Coin <noreply@aistakecoin.com>
+To: vikram19951105@gmail.com
+Subject: New Token Purchase Request #TNX000017
+Message-ID: <95d630840d174167e1bf214c16d8d038@aistakecoin.com>
+MIME-Version: 1.0
+Date: Tue, 23 Sep 2025 16:36:12 +0000
+Content-Type: multipart/alternative; boundary=UDb-maVU
+X-From-Rewrite: unmodified, already matched
+X-Rspamd-Queue-Id: 4cWQbK0yfwzHsG7
+
+--UDb-maVU
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+AI Stake Coin: https://aistakecoin.com
+
+# Hello Admin,
+
+=09=09You h=
+ave received a token purchased request form Rahul.Order details are follows=
+:Order ID:#TNX000017ICO Stage:AI STAKEToken Number:22,000 AISBonus :0 AIS T=
+otal Token:22,000 AIS Payment Amount:61.6 USDTPayment Status:PendingPayment=
+ Method:ManualOrder By: RahulEmail Address: rt290336@gmail.comPlease login =
+into account and check details of transaction and take necessary steps.PS. =
+Do not reply to this email. Thank you.
+
+=09
+
+=C2=A9 2025 AI Stake C=
+oin. All rights reserved.
+
+--UDb-maVU
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.=
+w3.org/1999/xhtml">
+<head>
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: bord=
+er-box; background-color: #eaf3fc; color: #526283; height: 100%; hyphens: a=
+uto; line-height: 1.4; margin: 0; -moz-hyphens: auto; -ms-word-break: break=
+-all; width: 100% !important; -webkit-hyphens: auto; -webkit-text-size-adju=
+st: none; word-break: break-word;">
+<style>
+@media only screen and (max-width: 600px) {
+.inner-body {
+width: 100% !important;
+}
+
+.footer {
+width: 100% !important;
+}
+}
+@media only screen and (max-width: 500px) {
+.button {
+width: 100% !important;
+}
+}
+</style>
+<table class=3D"wrapper" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"=
+ style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-bo=
+x; background-color: #eaf3fc; margin: 0; padding: 0; width: 100%; -premaile=
+r-cellpadding: 0; -premailer-cellspacing: 0; -premailer-width: 100%;">
+<tr>
+<td align=3D"center" style=3D"font-family: Avenir, Helvetica, sans-serif; b=
+ox-sizing: border-box;">
+<table class=3D"content" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"=
+ style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-bo=
+x; margin: 0; padding: 0; width: 100%; -premailer-cellpadding: 0; -premaile=
+r-cellspacing: 0; -premailer-width: 100%;">
+<tr>
+<td class=3D"header" style=3D"font-family: Avenir, Helvetica, sans-serif; b=
+ox-sizing: border-box; padding: 20px 0 0 0; text-align: center;">
+<a href=3D"https://aistakecoin.com" style=3D"font-family: Avenir, Helvetica=
+, sans-serif; box-sizing: border-box; color: #2b56f5; font-size: 45px; font=
+-weight: bold; text-decoration: none; text-shadow: 0 1px 0 white;">
+<img height=3D"50" src=3D"https://aistakecoin.com/images/logo-mail.png" alt=
+=3D"AI Stake Coin" style=3D"font-family: Avenir, Helvetica, sans-serif; box=
+-sizing: border-box; max-width: 100%; border: none; max-height: 75px;">
+</a>
+</td>
+</tr>
+<tr>
+<td class=3D"body" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-box; bac=
+kground-color: transparent; border-bottom: 1px solid #EDEFF2; border-top: 1=
+px solid #EDEFF2; margin: 0; padding: 0; width: 100%; -premailer-cellpaddin=
+g: 0; -premailer-cellspacing: 0; -premailer-width: 100%;">
+<table class=3D"inner-body" align=3D"center" width=3D"570" cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"font-family: Avenir, Helvetica, sans-serif; bo=
+x-sizing: border-box; background-color: transparent; margin: 0 auto; paddin=
+g: 0; width: 620px; -premailer-cellpadding: 0; -premailer-cellspacing: 0; -=
+premailer-width: 620px;">
+<tr>
+<td class=3D"content-cell" style=3D"font-family: Avenir, Helvetica, sans-se=
+rif; box-sizing: border-box; padding: 20px 10px;">
+<table class=3D"panel" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"font-family: Avenir, Helvetica, sans-serif; b=
+ox-sizing: border-box; text-align: center; margin: 0 0 11px;">
+<tr>
+<td=
+ class=3D"panel-content warning" style=3D"font-family: Avenir, Helvetica, s=
+ans-serif; box-sizing: border-box; background-color: #ffffff; padding: 25px=
+ 20px; border-bottom: 4px solid #ffc100 !important; text-align: center !imp=
+ortant;">
+<table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"font-family: Avenir, Helvetica, sans-serif; box-=
+sizing: border-box;">
+<tr>
+<td class=3D"panel-item" style=3D"font-famil=
+y: Avenir, Helvetica, sans-serif; box-sizing: border-box; padding: 0;">
+<=
+h1 style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-=
+box; color: #2F3133; font-size: 19px; font-weight: bold; margin-top: 0; tex=
+t-align: left;">Hello Admin,</h1>
+<div class=3D"text-left" style=3D"font-=
+family: Avenir, Helvetica, sans-serif; box-sizing: border-box; text-align: =
+left !important;">
+=09=09You have received a token purchased request form=
+ Rahul.<br><table class=3D"table order" style=3D"font-family: Avenir, Helve=
+tica, sans-serif; box-sizing: border-box; width: 100%; margin: 20px 0px 30p=
+x; border-bottom: 1px solid rgba(0,0,0,0.15);">
+<thead style=3D"font-fami=
+ly: Avenir, Helvetica, sans-serif; box-sizing: border-box;"><th colspan=3D"=
+3" style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-=
+box; padding-bottom: 8px; margin: 0; text-align: left; padding: 0px 15px 7p=
+x 0px; border-bottom: 1px solid rgba(0,0,0,0.15);">Order details are follow=
+s:</th></thead>
+<tbody class=3D"text-left" style=3D"font-family: Avenir, =
+Helvetica, sans-serif; box-sizing: border-box; text-align: left !important;=
+">
+<tr>
+<td width=3D"150" style=3D"font-family: Avenir, Helvetica, sans=
+-serif; box-sizing: border-box; color: #74787E; margin: 0; font-size: 14px;=
+ line-height: 20px; padding: 5px 15px 5px 0px;">Order ID</td>
+<td width=
+=3D"15" style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: bo=
+rder-box; color: #74787E; margin: 0; font-size: 14px; line-height: 20px; pa=
+dding: 5px 15px 5px 0px;">:</td>
+<td style=3D"font-family: Avenir, Helvet=
+ica, sans-serif; box-sizing: border-box; color: #74787E; margin: 0; font-si=
+ze: 14px; line-height: 20px; padding: 5px 15px 5px 0px;"><strong style=3D"f=
+ont-family: Avenir, Helvetica, sans-serif; box-sizing: border-box;">#TNX000=
+017</strong></td>
+</tr>
+<tr>
+<td style=3D"font-family: Avenir, Helvet=
+ica, sans-serif; box-sizing: border-box; color: #74787E; margin: 0; font-si=
+ze: 14px; line-height: 20px; padding: 5px 15px 5px 0px;">ICO Stage</td>
+<=
+td style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-=
+box; color: #74787E; margin: 0; font-size: 14px; line-height: 20px; padding=
+: 5px 15px 5px 0px;">:</td>
+<td style=3D"font-family: Avenir, Helvetica, =
+sans-serif; box-sizing: border-box; color: #74787E; margin: 0; font-size: 1=
+4px; line-height: 20px; padding: 5px 15px 5px 0px;"><strong style=3D"font-f=
+amily: Avenir, Helvetica, sans-serif; box-sizing: border-box;">AI STAKE</st=
+rong></td>
+</tr>
+<tr>
+<td style=3D"font-family: Avenir, Helvetica, sa=
+ns-serif; box-sizing: border-box; color: #74787E; margin: 0; font-size: 14p=
+x; line-height: 20px; padding: 5px 15px 5px 0px;">Token Number</td>
+<td s=
+tyle=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-box;=
+ color: #74787E; margin: 0; font-size: 14px; line-height: 20px; padding: 5p=
+x 15px 5px 0px;">:</td>
+<td style=3D"font-family: Avenir, Helvetica, sans=
+-serif; box-sizing: border-box; color: #74787E; margin: 0; font-size: 14px;=
+ line-height: 20px; padding: 5px 15px 5px 0px;"><strong style=3D"font-famil=
+y: Avenir, Helvetica, sans-serif; box-sizing: border-box;">22,000 AIS</stro=
+ng></td>
+</tr>
+<tr>
+<td style=3D"font-family: Avenir, Helvetica, sans=
+-serif; box-sizing: border-box; color: #74787E; margin: 0; font-size: 14px;=
+ line-height: 20px; padding: 5px 15px 5px 0px;">Bonus </td>
+<td style=3D"=
+font-family: Avenir, Helvetica, sans-serif; box-sizing: border-box; color: =
+#74787E; margin: 0; font-size: 14px; line-height: 20px; padding: 5px 15px 5=
+px 0px;">:</td>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif; =
+box-sizing: border-box; color: #74787E; margin: 0; font-size: 14px; line-he=
+ight: 20px; padding: 5px 15px 5px 0px;">
+<strong style=3D"font-family: Av=
+enir, Helvetica, sans-serif; box-sizing: border-box;">0 AIS</strong> </td>=
+
+</tr>
+<tr>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif; =
+box-sizing: border-box; color: #74787E; margin: 0; font-size: 14px; line-he=
+ight: 20px; padding: 5px 15px 5px 0px;">Total Token</td>
+<td style=3D"fon=
+t-family: Avenir, Helvetica, sans-serif; box-sizing: border-box; color: #74=
+787E; margin: 0; font-size: 14px; line-height: 20px; padding: 5px 15px 5px =
+0px;">:</td>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif; box=
+-sizing: border-box; color: #74787E; margin: 0; font-size: 14px; line-heigh=
+t: 20px; padding: 5px 15px 5px 0px;">
+<strong style=3D"font-family: Aveni=
+r, Helvetica, sans-serif; box-sizing: border-box;">22,000 AIS</strong> </td=
+>
+</tr>
+<tr>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif;=
+ box-sizing: border-box; color: #74787E; margin: 0; font-size: 14px; line-h=
+eight: 20px; padding: 5px 15px 5px 0px;">Payment Amount</td>
+<td style=3D=
+"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-box; color:=
+ #74787E; margin: 0; font-size: 14px; line-height: 20px; padding: 5px 15px =
+5px 0px;">:</td>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif;=
+ box-sizing: border-box; color: #74787E; margin: 0; font-size: 14px; line-h=
+eight: 20px; padding: 5px 15px 5px 0px;"><strong style=3D"font-family: Aven=
+ir, Helvetica, sans-serif; box-sizing: border-box;">61.6 USDT</strong></td>=
+
+</tr>
+<tr>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif; =
+box-sizing: border-box; color: #74787E; margin: 0; font-size: 14px; line-he=
+ight: 20px; padding: 5px 15px 5px 0px;">Payment Status</td>
+<td style=3D"=
+font-family: Avenir, Helvetica, sans-serif; box-sizing: border-box; color: =
+#74787E; margin: 0; font-size: 14px; line-height: 20px; padding: 5px 15px 5=
+px 0px;">:</td>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif; =
+box-sizing: border-box; color: #74787E; margin: 0; font-size: 14px; line-he=
+ight: 20px; padding: 5px 15px 5px 0px;"><strong style=3D"font-family: Aveni=
+r, Helvetica, sans-serif; box-sizing: border-box;">Pending</strong></td>
+=
+</tr>
+<tr>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif; box=
+-sizing: border-box; color: #74787E; margin: 0; font-size: 14px; line-heigh=
+t: 20px; padding: 5px 15px 5px 0px;">Payment Method</td>
+<td style=3D"fon=
+t-family: Avenir, Helvetica, sans-serif; box-sizing: border-box; color: #74=
+787E; margin: 0; font-size: 14px; line-height: 20px; padding: 5px 15px 5px =
+0px;">:</td>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif; box=
+-sizing: border-box; color: #74787E; margin: 0; font-size: 14px; line-heigh=
+t: 20px; padding: 5px 15px 5px 0px;"><strong style=3D"font-family: Avenir, =
+Helvetica, sans-serif; box-sizing: border-box;">Manual</strong></td>
+</tr=
+>
+</tbody>
+</table>
+<br>Order By: Rahul<br>Email Address: rt290336@gm=
+ail.com<br>Please login into account and check details of transaction and t=
+ake necessary steps.<br><br>PS. Do not reply to this email. <br>Thank you.<=
+br>
+=09</div>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border=
+-box;">
+<table class=3D"footer" align=3D"center" width=3D"620" cellpadding=3D"0" ce=
+llspacing=3D"0" style=3D"font-family: Avenir, Helvetica, sans-serif; box-si=
+zing: border-box; margin: 0 auto; padding: 0; text-align: center; width: 62=
+0px; -premailer-cellpadding: 0; -premailer-cellspacing: 0; -premailer-width=
+: 620px;">
+<tr>
+<td class=3D"content-cell" align=3D"center" style=3D"font-family: Avenir, H=
+elvetica, sans-serif; box-sizing: border-box; padding: 20px 10px;">
+<p style=3D"font-family: Avenir, Helvetica, sans-serif; box-sizing: border-=
+box; line-height: 1.5em; margin-top: 0; color: #526283; font-size: 12px; te=
+xt-align: center;">Copyright =C2=A9 2025 AI Stake Coin. All Right Reserved.=
+</p>
+
+<ul class=3D"social" style=3D"font-family: Avenir, Helvetica, sans-serif; b=
+ox-sizing: border-box; line-height: 1.4; margin: 10px -4px 0; padding: 0; t=
+ext-align: center;">
+</ul>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>
+--UDb-maVU--
+
+
+--4cWQbK0yfwzHsG7.1758645375/shared.jellyfish.systems--

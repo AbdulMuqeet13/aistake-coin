@@ -1,0 +1,152 @@
+Return-Path: <account-security-noreply@accountprotection.microsoft.com>
+Delivered-To: aistake@aistakecoin.com
+Received: from server288.web-hosting.com
+	by server288.web-hosting.com with LMTP
+	id KhvhDkFHxGgljh0A+6V35w
+	(envelope-from <account-security-noreply@accountprotection.microsoft.com>)
+	for <aistake@aistakecoin.com>; Fri, 12 Sep 2025 12:16:01 -0400
+Return-path: <account-security-noreply@accountprotection.microsoft.com>
+Envelope-to: aistake@aistakecoin.com
+Delivery-date: Fri, 12 Sep 2025 12:16:01 -0400
+Received: from [198.54.122.200] (port=44500 helo=asp-relay-shared.jellyfish.systems)
+	by server288.web-hosting.com with esmtps  (TLS1.3) tls TLS_AES_256_GCM_SHA384
+	(Exim 4.98.2)
+	(envelope-from <account-security-noreply@accountprotection.microsoft.com>)
+	id 1ux6RN-000000087s7-0GgM
+	for aistake@aistakecoin.com;
+	Fri, 12 Sep 2025 12:16:01 -0400
+Authentication-Results: asp-relay-shared.jellyfish.systems;
+	dkim=pass header.d=accountprotection.microsoft.com header.s=selector1 header.b=lxw0qHug;
+	spf=pass (asp-relay-shared.jellyfish.systems: domain of account-security-noreply@accountprotection.microsoft.com designates 40.107.243.128 as permitted sender) smtp.mailfrom=account-security-noreply@accountprotection.microsoft.com;
+	dmarc=pass (policy=reject) header.from=accountprotection.microsoft.com;
+	arc=pass ("microsoft.com:s=arcselector10001:i=1")
+Received: from NAM12-DM6-obe.outbound.protection.outlook.com (mail-dm6nam12on2128.outbound.protection.outlook.com [40.107.243.128])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange ECDHE (secp384r1) server-signature RSA-PSS (2048 bits) server-digest SHA256)
+	(No client certificate requested)
+	by asp-relay-shared.jellyfish.systems (Postfix) with ESMTPS id 4cNffv4WxTz4wFv
+	for <aistake@aistakecoin.com>; Fri, 12 Sep 2025 16:15:51 +0000 (UTC)
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=HEFA46kl3YtDfxRtoz2ZOFXiXf8/ayKeRsRj9ZxYsIcMkI4YTLqiiBC6/q/7PDYRZcxykK3VprBLYpSNpyvAI8bTSmeuGiCL8vnaLDNXg+0qXOA3DPcaOum/fw3uBYk2pnpEt7Nk4vo8UHLFTusHMC97cKefrVDxOBVc8ssfqVTGRQ4r8F8nsuy0YCRZ/heHfz3xGbSTCekiHTUofDDjiWCVjuGc+34eJ0Gx0+4P+3QDnixK3rsYHoHSI4UISfDt49nxrpD2i1jx2KGdOrCa7rkn3OlErxfIQGiVK1+OLl/DSAr+VfLoStzqj4etYByQdFHcjrKJjRPjZKogN9vBUQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=59LawJjopq3X0k2M9E82jXTbHCI5rWxWHwKTYKS/FZk=;
+ b=AGU2O8fMtFH3SjrIsSJYViyzGrhQ1dPFUG/7idJUsbRZZJHaAO9zrQK618omdPePnNO9It89T3cPuPiogvMcqVV3qceMHM8bgSRRgFcVpJfnO/f3IUpVfF56klbsA8WwCtBZ7n2AUoXpmp1PA9/O+WNvxTm4oKoBQXdvmkzAaebBgmzLjG4EnLcNzNBM6WmEdEJGN30CDktzBDNccdBUIjmo07krDqk8gJ2Z/oc1cXbEpgHnaPiX4IT0xr1DJCJ3vZVC98kyDjl2MmhpPYzsUtQu5s4rmx2CYtOCLxz7OKGg9hgj90OElHBpTItW2Ti5ExF/YuBSAzAoTDl3Qz6XqQ==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=none; dmarc=none
+ action=none header.from=accountprotection.microsoft.com; dkim=none (message
+ not signed); arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=accountprotection.microsoft.com; s=selector1;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-SenderADCheck;
+ bh=59LawJjopq3X0k2M9E82jXTbHCI5rWxWHwKTYKS/FZk=;
+ b=lxw0qHugb+zkeKbwXN3oy4a6zwmtCtzsbJgy38U5522GgY34wj9uCmeTaJAV2yFUzmocHk0zpBprkWxy7NJJs44ZOblFvc0X7hKG4OWffYSEO1LH6kfI4Z1m5NuAE6nB2JACRFRrY7woUvZjdaMosksrS/z3d6wLaa9bP4wkphA=
+Received: from CY5PR14CA0011.namprd14.prod.outlook.com (2603:10b6:930:2::20)
+ by SA1PR16MB6017.namprd16.prod.outlook.com (2603:10b6:806:3b4::16) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9094.22; Fri, 12 Sep
+ 2025 16:15:47 +0000
+Received: from CY4PEPF0000FCBE.namprd03.prod.outlook.com
+ (2603:10b6:930:2:cafe::7d) by CY5PR14CA0011.outlook.office365.com
+ (2603:10b6:930:2::20) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.20.9115.17 via Frontend Transport; Fri,
+ 12 Sep 2025 16:15:47 +0000
+X-MS-Exchange-Authentication-Results: spf=none (sender IP is 23.98.229.239)
+ smtp.mailfrom=accountprotection.microsoft.com; dkim=none (message not signed)
+ header.d=none;dmarc=none action=none
+ header.from=accountprotection.microsoft.com;
+Received: from accountprotection.microsoft.com (23.98.229.239) by
+ CY4PEPF0000FCBE.mail.protection.outlook.com (10.167.242.100) with Microsoft
+ SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9115.13
+ via Frontend Transport; Fri, 12 Sep 2025 16:15:46 +0000
+From: Microsoft account team
+	<account-security-noreply@accountprotection.microsoft.com>
+Date: Fri, 12 Sep 2025 09:15:46 -0700
+Subject: Your single-use code
+To: aistake@aistakecoin.com
+X-Priority: 3
+X-MSAPipeline: MessageDispatcherEOP
+Message-ID: <9PPXON8T6RU4.ZG1RQB5PNI9H3@sn1pepf0003b6ea>
+X-MSAMetaData: =?utf-8?q?Dj8wg5LuLzXbsDqu7wrbbnGwHAFT257gEPngZL*gcKLppKpZ1A9VYvHtklCM!?=
+ =?utf-8?q?b!fnqzAS3Bp*Fg6FL17QtDXxLROV2LW05TJpA*lQ06pgbRkbnqfGvdGEaeij2?=
+ =?utf-8?q?HwBq0!4A$$?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=-FUpNdjwTK76gsi1LxHU8iQ=="
+X-MS-TrafficTypeDiagnostic:
+	CY4PEPF0000FCBE:EE_FirstParty-MicrosoftAccount-V3-System|SA1PR16MB6017:EE_FirstParty-MicrosoftAccount-V3-System
+X-MS-PublicTrafficType: Email
+X-MS-Office365-Filtering-Correlation-Id: 452ab707-6510-4a46-e5b7-08ddf217a1d9
+X-MS-Exchange-SenderADCheck: 1
+X-MS-Exchange-AntiSpam-Relay: 0
+X-Microsoft-Antispam: BCL:0;ARA:13230040|61400799027|376014|7053199007;
+X-Microsoft-Antispam-Message-Info:
+	=?utf-8?B?bVhuM0o3YkhoTjdPZEttRHovWGp4SU9jRjlMTHk4Vk14NThmeEN1elU1OXN4?=
+ =?utf-8?B?L0lDN2d1WW5HTlVXZ0RxZmJRdG03T0hSS2ZlQWVOOHNIVEZWUkNTK3lZbDFY?=
+ =?utf-8?B?c0VDTVJSVDVXOENmMHFDRWc4aXJNbGZacWovZWZBZTJCemJRT0lpRGg3RVZ4?=
+ =?utf-8?B?ZmhWWXRKVXRsOHJjbXRYdGN4elJrNk15RWVNZEhZUk85OU11RjB3MjBJblg1?=
+ =?utf-8?B?VXlwYjBaV1VoWU1GT3FuT3BlM3BCRzMrSUJ4SGdvQ0lEVVNLZ3RxYi9rc0Fk?=
+ =?utf-8?B?OUdmQzBuam9XajJ1QWhrSCthZ1FuaGpsdkt6MVkwT25MVDByU2ZrU2xEY3VK?=
+ =?utf-8?B?NkpjcXFkUmlDRDRxc2hWZDFOL3NVd09mN3hvMm42Ty81K3QrQm01ZG0wTHdx?=
+ =?utf-8?B?QnhnQmN3WnNwOFJtcmQvM1NYTnY3VGVvdXlGVnNWbUFPSXM1YVZ6SkdHazVF?=
+ =?utf-8?B?WmIra3FiZ1ViOGc2eTlVZWtIeUtKek1uT1FvU2k5Q3lxNVZXekpYYXlxaEM1?=
+ =?utf-8?B?b1UzeGxoeGE0b3Q3Wlh2L3FUYmtuQjZWK2RtK2RiUkNycTVwVjl3Wm1UTVE3?=
+ =?utf-8?B?VTV5Zlp2VmFucWthaklIYkFqZVNKVVJlYVdISlczZUhCRm5RNU1UaWtxVkxU?=
+ =?utf-8?B?dnZJbCswQVl4Sk1KNDFQUUJSSHZRSkdsV1RQL3RoVzBYV1gxN0Z4Yll3dnpy?=
+ =?utf-8?B?VHRjNG9BWTNrd2NzRjB5aFdSQ3o5S2RLcEJlYU5acGFiWVZza0VIUUhEUSti?=
+ =?utf-8?B?Vk9EU0U4TmlxVmpNWm5ETHVUeUFtcUZRZGIrTTJMME1WZTV0RlNTeTY1bjdO?=
+ =?utf-8?B?UFZOa2JKeGMrbmgzWmFadXFoK1NBd3pPL2RRNUFoS0dHMnJ4NERNR2xRcE1p?=
+ =?utf-8?B?M3pmaGdDOGpadmc3WGpiaEtVemZla3ZnS2VGdDNsaTFZeU5SQ1U5b05tNFhm?=
+ =?utf-8?B?WUtwa3hJbXdML3F3TUtzVE82MU1nenhWSDQ5d3NWN0VsR1phK2hQWWFMWi9w?=
+ =?utf-8?B?aDloN1ZDUHFCa1pFb05iMEQ0SWRSV1U3WkhZUS8vS1QzdDlZOUpIL0JFdTJ6?=
+ =?utf-8?B?NEk0dFhzTDJrSDRGU3pVdklNUHJReVA2VnhDVzZMNFBTcXljQWlDSGFPQVBw?=
+ =?utf-8?B?WHB2S285aGp0b294U1FQMHJxV2Y2WG5TT2tZNmMyYm1qUWh3K1pHSzQwR2V1?=
+ =?utf-8?B?bGtMb2NKYnlZd2dXM2ZRL3l1Q3VxaG5rRkNCWVBZNnh1dXRYTm9GR1QrT2Iz?=
+ =?utf-8?B?TGdrMW1zWVFScXBOU1ltcHo5RnNXRGJ1TjF0RXN5NTczN3A3dXI0UWM0YU9a?=
+ =?utf-8?B?bVZ3SC9MQnhEZjRpc0JvVlRxNjNWem9tQmVtbGx5NmxmUm1Rbjk1RHpWaXg0?=
+ =?utf-8?B?L1RIUEVzZlFJU3hjek5BTjVpbzV3ZStlYjNqQXRhUEZpZ0hHTVgwQWFFTE5Y?=
+ =?utf-8?B?L2JuQVR5SFNMNkJISlFuMXhQSU1sZlQxdkpVYkZ6S0RhMk5nK21naW9EeXFR?=
+ =?utf-8?B?czJ0aFRSdEVaM1dJRnl5U1orbmIvWkdaNWU4RXBxK3cremVNZi93OFQ5RzZu?=
+ =?utf-8?B?YUY2VDFyUnVzLzhkTTc3NXJXeW1SVjFjd1ZqdTViQTgwMHU0aXMrUWg0MWxX?=
+ =?utf-8?B?MGhFZTRocVZ6Uy9NTUJiT0xPZEh6QmNadFI2WFhNaUo1MklkVm4vOENZazAr?=
+ =?utf-8?B?dWJxcGJ4b0ZJc1p1T2tNT3ZnVlJJbC9FYXpOL0xpUEQ3d1IzR3Y1NmRRNlVj?=
+ =?utf-8?B?UnhUaHAwbXM0aEl2UHZKbEVhQ1FCeGIybHppVDdIV1BpMzVkcVhGZWVyMVBR?=
+ =?utf-8?B?U3ptMm5vU0xVZHNrUHF6ZVdrWWNuT0RZUUMweWxJSE9lZXNOQ1pheEpUWGRX?=
+ =?utf-8?B?OVRqeFlrcWhwd1BMVmU0SWcwTnlrZjJIUXo5QmNGeFM0ZHMwa2x2OE91WW1N?=
+ =?utf-8?B?eTdleDBERjJmY1ZqTTVaN0kyNjB3eDNmQVFldStZZE1NZnhNVytsVGtVTExk?=
+ =?utf-8?B?YW9PUzNubWhKTHhxNThGamtOUlRwVk52Ti9aVE5VbGlBdUR6TUJNWkM0Umov?=
+ =?utf-8?B?aW5ZK2Z2ZU50K29UK3BndUtCMzJ0ZzMxUEExWXM1bFdaSllMRUl3Q05rS0R2?=
+ =?utf-8?Q?1SL1Vor/kRst0IrYPNx0nOtdY?=
+X-Forefront-Antispam-Report:
+	CIP:23.98.229.239;CTRY:US;LANG:en;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:accountprotection.microsoft.com;PTR:InfoDomainNonexistent;CAT:NONE;SFS:(13230040)(61400799027)(376014)(7053199007);DIR:OUT;SFP:1102;
+X-MS-Exchange-AntiSpam-MessageData-ChunkCount: 1
+X-MS-Exchange-AntiSpam-MessageData-0:
+	swU+n6/6Iyr0SDhXE/EogMPXu2MqMMFBRUxC3jbO31eVVOL3ACE0EayT35NJnuYK2dcXKugnQ9A/OZFLECsDvgSYgXiMJrqFznpNfvQ8Lu2aG1x4QmXm+2CW7ZPHHz5kc15bK2pvQW1QC1neJizyov26rbQB6WokfgwS37U57Fj/WMSuwUK5fec15k2M43uTfY+qFBfogUFFH+wMkAA7KLcOU+b2PL2Co86fz90WGzjBNc6XPg+eFZJ33KRPY7lLbpvmWhBAnO3s2q13s2kDjzQq/0EV57MMT/O+tZMidXTfnvSV1JL1BdiXQ8/MaJELpx5ZBRm3/QNtMicvY3z22VwTHeJd/Lui6OFl5kK0c/ivWw/hZORbEjMOI4DH/33MJRojaJQUMXuLKQWmH48q8OQt4Q8iwLqN6k7iYOsbCR2g1GKme/JwFIAbea12RIfVA7sDt0kbzEf0yLqXHtZjSd6bx0dw5TL8gn/CzL2eZVlWzMzpvOkH+qE4TtZMoXrZW2HGJdcCaUKJgeDCKTOrBA==
+X-OriginatorOrg: accountprotection.microsoft.com
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 12 Sep 2025 16:15:46.8872
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 452ab707-6510-4a46-e5b7-08ddf217a1d9
+X-MS-Exchange-CrossTenant-Id: 5ba90553-c2cd-460e-b5fd-ab93ad9155c7
+X-MS-Exchange-CrossTenant-OriginalAttributedTenantConnectingIp: TenantId=5ba90553-c2cd-460e-b5fd-ab93ad9155c7;Ip=[23.98.229.239];Helo=[accountprotection.microsoft.com]
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: TreatMessagesAsInternal-CY4PEPF0000FCBE.namprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: SA1PR16MB6017
+
+--=-FUpNdjwTK76gsi1LxHU8iQ==
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Hi aistake@aistakecoin.com,
+
+We received your request for a single-use code to use with your Microsoft account.
+
+Your single-use code is: 524703
+
+Only enter this code on an official website or app. Don't share it with anyone. We'll never ask for it outside an official platform.
+
+Thanks,
+The Microsoft account team
+Privacy Statement: https://go.microsoft.com/fwlink/?LinkId=521839
+Microsoft Corporation, One Microsoft Way, Redmond, WA 98052
+
+--=-FUpNdjwTK76gsi1LxHU8iQ==--
