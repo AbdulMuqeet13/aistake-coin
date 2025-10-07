@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/.trash/public.1/tokenlite_app" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/.trash/tokenlite-ico-script-v1.8.0.3/tokenlite/tokenlite_app" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/.trash/tokenlite/tokenlite_app" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/.trash/tokenlite_app" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/.trash/tokenlite_app.1" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/tokenlite/tokenlite_app" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
