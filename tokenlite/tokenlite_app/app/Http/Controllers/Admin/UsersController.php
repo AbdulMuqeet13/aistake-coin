@@ -377,7 +377,7 @@ class UsersController extends Controller
                 $user->save();
                 $user->meta->save();
                 if(is_active_referral_system()) {
-                    ReferralHelper::referral_signup_bonus($user);  
+                    ReferralHelper::referral_signup_bonus($user);
                 }
                 $result['reload'] = true;
                 try {

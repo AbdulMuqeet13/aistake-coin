@@ -37,24 +37,24 @@ class IcoHandler
         if (file_exists(storage_path('installed'))) {
             $skip = $request->hasCookie('ico_nio_reg_skip');
             $last = (int)get_setting('piks_ger_oin_oci', 0);
-            if ($request->is('admin*') && !$request->is('admin/apps-register') && !$request->is('admin/system-info')) {
-                if ($request->isMethod('POST') && (!$this->check_body() || $this->app_demo_unlock())) {
-                    $response['msg'] = 'warning';
-                    $response['status'] = 'die';
-                    $response['message'] = __('auth.health.save_action');
-
-                    if ($request->ajax()) {
-                        return response()->json($response);
-                    }
-                    return back()->with([$response['msg'] => $response['message']]);
-                }
-                if ($skip != true || $last > 3) {
-                    $thanks = ['thanks' => config('session.timeout')];
-                    if (!$this->check_body() || $this->app_demo_unlock()) {
-                        return redirect()->route('admin.niolite')->with($thanks);
-                    }
-                }
-            }
+//            if ($request->is('admin*') && !$request->is('admin/apps-register') && !$request->is('admin/system-info')) {
+//                if ($request->isMethod('POST') && (!$this->check_body() || $this->app_demo_unlock())) {
+//                    $response['msg'] = 'warning';
+//                    $response['status'] = 'die';
+//                    $response['message'] = __('auth.health.save_action');
+//
+//                    if ($request->ajax()) {
+//                        return response()->json($response);
+//                    }
+//                    return back()->with([$response['msg'] => $response['message']]);
+//                }
+//                if ($skip != true || $last > 3) {
+//                    $thanks = ['thanks' => config('session.timeout')];
+//                    if (!$this->check_body() || $this->app_demo_unlock()) {
+//                        return redirect()->route('admin.niolite')->with($thanks);
+//                    }
+//                }
+//            }
             return $next($request);
         } else {
             return redirect()->route('home');

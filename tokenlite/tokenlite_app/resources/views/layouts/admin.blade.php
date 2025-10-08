@@ -93,6 +93,9 @@
                             <a href="{{ route('admin.stages') }}"><em class="ikon ikon-coins"></em> ICO/STO Stage</a>
                         </li>
                         @endif
+                        <li{!! ((is_page('stages'))? ' class="active"' : '') !!}>
+                            <a href="{{ route('admin.stakes') }}"><em class="ikon ikon-docs"></em> Stakes</a>
+                        </li>
                         @if(gup('setting'))
                         <li class="has-dropdown"><a class="drop-toggle" href="javascript:void(0)"><em class="ikon ikon-settings"></em> Settings</a>
                             <ul class="navbar-dropdown">
@@ -122,7 +125,7 @@
             </div>{{-- .container --}}
         </div>{{-- .navbar --}}
     </div>{{-- .topbar-wrap --}}
-    
+
     @yield('content')
 
     <div class="footer-bar">

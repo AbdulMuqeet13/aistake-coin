@@ -106,6 +106,7 @@ Route::prefix('admin')->middleware(['auth', 'admin', 'verify_user', 'g2fa', 'ico
     Route::get('/stages', 'Admin\IcoController@index')->middleware('ico')->name('stages');
     Route::get('/stages/create', 'Admin\IcoController@create_stage')->middleware('ico')->name('stages.create');
     Route::get('/stages/{id}', 'Admin\IcoController@edit_stage')->middleware('ico')->name('stages.edit');
+    Route::get('/stakes/', 'Admin\StakesController@index')->middleware('ico')->name('stakes'); //v1.1.0
     Route::get('/users/{role?}', 'Admin\UsersController@index')->middleware('ico')->name('users'); //v1.1.0
     Route::get('/users/wallet/change-request', 'Admin\UsersController@wallet_change_request')->middleware('ico')->name('users.wallet.change');
     Route::get('/kyc-list/{status?}', 'Admin\KycController@index')->middleware('ico')->name('kycs'); //v1.1.0
@@ -126,6 +127,9 @@ Route::prefix('admin')->middleware(['auth', 'admin', 'verify_user', 'g2fa', 'ico
         Route::post('/users/delete/all', 'Admin\UsersController@delete_unverified_user')->name('users.delete')->middleware('demo_user');
         Route::post('/users/email/send', 'Admin\UsersController@send_email')->name('users.email')->middleware('demo_user');
         Route::post('/users/insert', 'Admin\UsersController@store')->middleware(['super_admin', 'demo_user'])->name('users.add');
+        Route::post('/stakes/insert', 'Admin\StakesController@store')->middleware(['super_admin', 'demo_user'])->name('stakes.add');
+        Route::post('/stakes/update', 'Admin\StakesController@update')->middleware(['super_admin', 'demo_user'])->name('stakes.update');
+        Route::post('/stakes/delete', 'Admin\StakesController@destroy')->name('stakes.delete');
         Route::post('/profile/update', 'Admin\AdminController@profile_update')->name('profile.update')->middleware('demo_user');
         Route::post('/profile/activity', 'Admin\AdminController@activity_delete')->name('profile.activity.delete')->middleware('demo_user');
         Route::post('/users/wallet/action', 'Admin\UsersController@wallet_change_request_action')->name('users.wallet.action')->middleware('demo_user');
