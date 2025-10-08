@@ -54,7 +54,8 @@ Route::post('admin/login/2fa', function () {
 // User Routes
 Route::prefix('user')->middleware(['auth', 'user', 'verify_user', 'g2fa'])->name('user.')->group(function () {
     Route::get('/', 'User\UserController@index')->name('home');
-    Route::get('/my-stake', 'User\StakeController@index')->name('stake.index');
+    Route::get('/my-stake', 'User\StakesController@index')->name('stake.index');
+    Route::post('/my-stake/store', 'User\StakesController@store')->name('stake.store');
     Route::get('/account', 'User\UserController@account')->name('account');
     Route::get('/account/activity', 'User\UserController@account_activity')->name('account.activity');
     Route::get('/contribute', 'User\TokenController@index')->name('token');

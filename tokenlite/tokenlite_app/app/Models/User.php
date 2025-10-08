@@ -14,6 +14,7 @@ namespace App\Models;
 use Carbon\Carbon;
 use App\Models\KYC;
 use App\Models\Setting;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Http\Request;
 use App\Notifications\ResetPassword;
 use Illuminate\Notifications\Notifiable;
@@ -85,7 +86,7 @@ class User extends Authenticatable // implements MustVerifyEmail
     {
         return $this->belongsTo('App\Models\UserMeta', 'id', 'userId');
     }
-    
+
     /**
      *
      * Relation with meta
@@ -110,6 +111,14 @@ class User extends Authenticatable // implements MustVerifyEmail
     public function logs()
     {
         return $this->belongsTo('App\Models\Activity', 'id', 'user_id');
+    }
+
+    /**
+     * @return HasMany
+     */
+    public function userStakes()
+    {
+        return $this->hasMany(UserStake::class);
     }
 
     /**

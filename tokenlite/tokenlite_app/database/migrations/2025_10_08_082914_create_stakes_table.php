@@ -15,8 +15,8 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->integer('months');
-            $table->integer('min_coins');
-            $table->integer('max_coins');
+            $table->double('min_coins');
+            $table->double('max_coins');
             $table->float('profit_percentage');
             $table->boolean('status');
             $table->timestamps();

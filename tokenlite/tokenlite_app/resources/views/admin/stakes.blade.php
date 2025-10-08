@@ -190,9 +190,9 @@
                         </div>
                         <div class="col-sm-6">
                             <div class="input-item input-with-label">
-                                <label class="input-item-label">Profit Percentage</label>
+                                <label class="input-item-label">Monthly Profit Percentage</label>
                                 <div class="input-wrap">
-                                    <input class="input-bordered" required="required" name="profit_percentage" type="number" placeholder="Profit Percentage">
+                                    <input class="input-bordered" required="required" name="profit_percentage" type="number" placeholder="Monthly Profit Percentage">
                                 </div>
                             </div>
                         </div>
@@ -263,9 +263,9 @@
                         </div>
                         <div class="col-sm-6">
                             <div class="input-item input-with-label">
-                                <label class="input-item-label">Profit Percentage</label>
+                                <label class="input-item-label">Monthly Profit Percentage</label>
                                 <div class="input-wrap">
-                                    <input class="input-bordered" id="stake_profit_percentage" required="required" name="profit_percentage" type="number" placeholder="Profit Percentage">
+                                    <input class="input-bordered" id="stake_profit_percentage" required="required" name="profit_percentage" type="number" placeholder="Monthly Profit Percentage">
                                 </div>
                             </div>
                         </div>
@@ -339,20 +339,5 @@
 
             $('#updateStake').modal('show');
         }
-        $(document).ready(function () {
-
-            {{--var $addTnx = $('.addTnx'), $ajax_modal = $('#ajax-modal');--}}
-
-            {{--$addTnx.on('click', function () {--}}
-            {{--    $.get(--}}
-            {{--        "{{ route('admin.ajax.transactions.create') }}",--}}
-            {{--        {user_id: $(this).data('uid')}--}}
-            {{--    ).done(response => {--}}
-            {{--        $ajax_modal.html(response);--}}
-            {{--        init_inside_modal();--}}
-            {{--        $ajax_modal.children('.modal').modal('show');--}}
-            {{--    });--}}
-            {{--});--}}
-        });
     </script>
 @endpush
