@@ -167,7 +167,7 @@ class UserPanel
             $return .= '<h6 class="card-title card-title-sm">'. active_stage()->name .'<span class="badge badge-success ucap">' . __($status) . '</span></h6>';
             $return .= '<h3 class="text-dark">1 ' . $_SYM . ' = ' . to_num($token_1price, 'max', ',', true) . ' ' . $_CUR .' <span class="d-block text-exlight ucap fs-12">1 '. $_CUR . ' = ' . to_num($token_1rate, 'max', ',', true) . ' ' . $token_ratec .'</span></h3>';
             $return .= '<div class="gaps-0-5x"></div><div class="d-flex align-items-center justify-content-between mb-0"><a href="'.route('user.token').'" class="btn btn-md btn-primary">'.__('Buy Token Now').'</a></div>';
-                
+
             $return .= '</div></div>';
         } else {
             $return .= '<div' . $g_id . ' class="token-information card card-full-height' . $g_cls . '">';
@@ -616,7 +616,7 @@ class UserPanel
         $return = ($refers) ? '<div'.$g_id.' class="referral-info card'.$g_cls.'"><div class="card-innr">'.$heading.$refers.'</div></div>' : '';
         return (get_page('referral', 'status') == 'active' ? $return : '');
     }
-  
+
     /**
      * resend_verification_email()
      *
@@ -626,6 +626,6 @@ class UserPanel
      */
     public static function resend_verification_email()
     {
-        return '<a href="' . route('verify.resend') . '" class="btn btn-sm btn-auto btn-info">' . __('Resend Email') . '</a>';  
+        return '<a href="' . route('verify.resend') . '" class="btn btn-sm btn-auto btn-info">' . __('Resend Email') . '</a>';
     }
 }

@@ -20,6 +20,8 @@ return new class extends Migration
             $table->tinyInteger('status')->default(1);
             $table->timestamp('start_date');
             $table->timestamp('end_date');
+            $table->timestamp('last_profit_date')->nullable();
+            $table->integer('profit_cycles_done')->default(0);
             $table->enum('reward_status', ['pending', 'completed', 'withdrawn'])->default('pending');
             $table->foreign('user_id')->references('id')->on('users');
             $table->timestamps();

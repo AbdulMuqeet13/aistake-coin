@@ -5,7 +5,6 @@ namespace app\Http\Controllers\User;
 use App\Http\Controllers\Controller;
 use App\Models\Stake;
 use App\Models\Transaction;
-use App\Models\User;
 use App\Models\UserStake;
 use Carbon\Carbon;
 use Illuminate\Http\Request;
@@ -52,10 +51,6 @@ class StakesController extends Controller
         DB::beginTransaction();
 
         try {
-            // Deduct coins from user's balance
-//            $user->token_balance -= $validated['coins'];
-//            $user->save();
-
             // Create stake record
             UserStake::create([
                 'user_id' => auth()->user()->id,

@@ -17,11 +17,18 @@ class UserStake extends Model
         'start_date',
         'end_date',
         'status',
-        'rewards_status'
+        'reward_status',
+        'profit_cycles_done',
+        'last_profit_date',
     ];
 
     public function stake(): \Illuminate\Database\Eloquent\Relations\BelongsTo
     {
         return $this->belongsTo(Stake::class);
+    }
+
+    public function user(): \Illuminate\Database\Eloquent\Relations\BelongsTo
+    {
+        return $this->belongsTo(User::class);
     }
 }

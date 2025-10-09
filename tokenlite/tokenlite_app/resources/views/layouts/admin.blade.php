@@ -66,7 +66,7 @@
         <div class="navbar">
             <div class="container">
                 <div class="navbar-innr">
-                    <ul class="navbar-menu" id="main-nav">
+                    <ul class="navbar-menu" id="main-nav" style="white-space: nowrap">
                         <li><a href="{{ route('admin.home') }}"><em class="ikon ikon-dashboard"></em> Dashboard</a></li>
                         @if(gup('tranx')||gup('view_tranx'))
                         <li{!! ((is_page('transactions')||is_page('transactions.pending')||is_page('transactions.approved')||is_page('transactions.bonuses'))? ' class="active"' : '') !!}>
@@ -93,8 +93,11 @@
                             <a href="{{ route('admin.stages') }}"><em class="ikon ikon-coins"></em> ICO/STO Stage</a>
                         </li>
                         @endif
-                        <li{!! ((is_page('stages'))? ' class="active"' : '') !!}>
+                        <li{!! ((is_page('stakes'))? ' class="active"' : '') !!}>
                             <a href="{{ route('admin.stakes') }}"><em class="ikon ikon-docs"></em> Stakes</a>
+                        </li>
+                        <li{!! ((is_page('withdraw'))? ' class="active"' : '') !!}>
+                            <a href="{{ route('admin.withdraw.index') }}"><em class="ikon ikon-exchange"></em> Withdraw Requests</a>
                         </li>
                         @if(gup('setting'))
                         <li class="has-dropdown"><a class="drop-toggle" href="javascript:void(0)"><em class="ikon ikon-settings"></em> Settings</a>
@@ -117,7 +120,7 @@
                         @endif
                     </ul>
                     @if(is_super_admin())
-                    <ul class="navbar-btns">
+                    <ul class="navbar-btns ml-3">
                         <li><a id="clear-cache" class="btn btn-auto btn-xs btn-dark btn-outline" href="{{ route('admin.clear.cache') }}"><em class="ti ti-trash"></em><span>CLEAR CACHE</span></a></li>
                     </ul>
                     @endif

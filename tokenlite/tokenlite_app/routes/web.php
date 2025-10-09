@@ -56,6 +56,8 @@ Route::prefix('user')->middleware(['auth', 'user', 'verify_user', 'g2fa'])->name
     Route::get('/', 'User\UserController@index')->name('home');
     Route::get('/my-stake', 'User\StakesController@index')->name('stake.index');
     Route::post('/my-stake/store', 'User\StakesController@store')->name('stake.store');
+    Route::get('/withdraw', 'User\WithdrawController@index')->name('withdraw.index');
+    Route::post('/withdraw', 'User\WithdrawController@store')->name('withdraw.store');
     Route::get('/account', 'User\UserController@account')->name('account');
     Route::get('/account/activity', 'User\UserController@account_activity')->name('account.activity');
     Route::get('/contribute', 'User\TokenController@index')->name('token');
@@ -108,6 +110,9 @@ Route::prefix('admin')->middleware(['auth', 'admin', 'verify_user', 'g2fa', 'ico
     Route::get('/stages/create', 'Admin\IcoController@create_stage')->middleware('ico')->name('stages.create');
     Route::get('/stages/{id}', 'Admin\IcoController@edit_stage')->middleware('ico')->name('stages.edit');
     Route::get('/stakes/', 'Admin\StakesController@index')->middleware('ico')->name('stakes'); //v1.1.0
+    Route::get('/withdrawals', 'Admin\WithdrawController@index')->name('withdraw.index');
+    Route::post('/withdrawals/{id}/approve', 'Admin\WithdrawController@approve')->name('withdraw.approve');
+    Route::post('/withdrawals/{id}/reject', 'Admin\WithdrawController@reject')->name('withdraw.reject');
     Route::get('/users/{role?}', 'Admin\UsersController@index')->middleware('ico')->name('users'); //v1.1.0
     Route::get('/users/wallet/change-request', 'Admin\UsersController@wallet_change_request')->middleware('ico')->name('users.wallet.change');
     Route::get('/kyc-list/{status?}', 'Admin\KycController@index')->middleware('ico')->name('kycs'); //v1.1.0

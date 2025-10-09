@@ -75,6 +75,7 @@
                         <li><a href="{{gws('main_website_url')}}" target="_blank"><em class="ikon ikon-home-link"></em> {{__('Main Site')}}</a></li>
                         @endif
                         <li><a href="{{route('user.stake.index')}}"><em class="ikon ikon-sign-btc"></em> {{__('My Stake')}}</a></li>
+                        <li><a href="{{route('user.withdraw.index')}}"><em class="ikon ikon-exchange"></em> {{__('Withdraw Request')}}</a></li>
                     </ul>
                     @if(!is_kyc_hide())
                     <ul class="navbar-btns">
