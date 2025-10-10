@@ -1,0 +1,178 @@
+[13-Sep-2025 06:46:27 UTC] PHP Warning:  require_once(/home/aistwlcf/public_html/../tokenlite_app/bootstrap/app.php): Failed to open stream: No such file or directory in /home/aistwlcf/public_html/index.php on line 53
+[13-Sep-2025 06:46:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/aistwlcf/public_html/../tokenlite_app/bootstrap/app.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aistwlcf/public_html/index.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/aistwlcf/public_html/index.php on line 53
+[13-Sep-2025 06:47:28 UTC] PHP Warning:  require_once(/home/aistwlcf/public_html/../tokenlite_app/bootstrap/app.php): Failed to open stream: No such file or directory in /home/aistwlcf/public_html/index.php on line 53
+[13-Sep-2025 06:47:28 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/aistwlcf/public_html/../tokenlite_app/bootstrap/app.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aistwlcf/public_html/index.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/aistwlcf/public_html/index.php on line 53
+[22-Sep-2025 08:27:32 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [2002] Can't connect to server on '127.0.0.1' (115) in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php:66
+Stack trace:
+#0 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(66): PDO->__construct()
+#1 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(44): Illuminate\Database\Connectors\Connector->createPdoConnection()
+#2 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php(24): Illuminate\Database\Connectors\Connector->createConnection()
+#3 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/ConnectionFactory.php(185): Illuminate\Database\Connectors\MySqlConnector->connect()
+#4 [internal function]: Illuminate\Database\Connectors\ConnectionFactory->Illuminate\Database\Connectors\{closure}()
+#5 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1231): call_user_func()
+#6 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1267): Illuminate\Database\Connection->getPdo()
+#7 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(512): Illuminate\Database\Connection->getReadPdo()
+#8 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(407): Illuminate\Database\Connection->getPdoForSelect()
+#9 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(812): Illuminate\Database\Connection->Illuminate\Database\{closure}()
+#10 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#11 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(398): Illuminate\Database\Connection->run()
+#12 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3130): Illuminate\Database\Connection->select()
+#13 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3115): Illuminate\Database\Query\Builder->runSelect()
+#14 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3703): Illuminate\Database\Query\Builder->Illuminate\Database\Query\{closure}()
+#15 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3114): Illuminate\Database\Query\Builder->onceWithColumns()
+#16 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/softnio/laravel-installer/src/Helpers/MigrationsHelper.php(29): Illuminate\Database\Query\Builder->get()
+#17 /home/aistwlcf/public_html/tokenlite/tokenlite_app/app/Exceptions/Handler.php(69): App\Exceptions\Handler->getExecutedMigrations()
+#18 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): App\Exceptions\Handler->render()
+#19 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#20 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#21 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#22 {main}
+
+Next Illuminate\Database\QueryException: SQLSTATE[HY000] [2002] Can't connect to server on '127.0.0.1' (115) (Connection: mysql, SQL: select * from `migrations`) in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php:825
+Stack trace:
+#0 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#1 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(398): Illuminate\Database\Connection->run()
+#2 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3130): Illuminate\Database\Connection->select()
+#3 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3115): Illuminate\Database\Query\Builder->runSelect()
+#4 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3703): Illuminate\Database\Query\Builder->Illuminate\Database\Query\{closure}()
+#5 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3114): Illuminate\Database\Query\Builder->onceWithColumns()
+#6 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/softnio/laravel-installer/src/Helpers/MigrationsHelper.php(29): Illuminate\Database\Query\Builder->get()
+#7 /home/aistwlcf/public_html/tokenlite/tokenlite_app/app/Exceptions/Handler.php(69): App\Exceptions\Handler->getExecutedMigrations()
+#8 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): App\Exceptions\Handler->render()
+#9 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#10 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#12 {main}
+  thrown in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 825
+[22-Sep-2025 08:28:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [2002] Can't connect to server on '127.0.0.1' (115) in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php:66
+Stack trace:
+#0 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(66): PDO->__construct()
+#1 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(44): Illuminate\Database\Connectors\Connector->createPdoConnection()
+#2 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php(24): Illuminate\Database\Connectors\Connector->createConnection()
+#3 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/ConnectionFactory.php(185): Illuminate\Database\Connectors\MySqlConnector->connect()
+#4 [internal function]: Illuminate\Database\Connectors\ConnectionFactory->Illuminate\Database\Connectors\{closure}()
+#5 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1231): call_user_func()
+#6 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1267): Illuminate\Database\Connection->getPdo()
+#7 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(512): Illuminate\Database\Connection->getReadPdo()
+#8 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(407): Illuminate\Database\Connection->getPdoForSelect()
+#9 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(812): Illuminate\Database\Connection->Illuminate\Database\{closure}()
+#10 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#11 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(398): Illuminate\Database\Connection->run()
+#12 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3130): Illuminate\Database\Connection->select()
+#13 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3115): Illuminate\Database\Query\Builder->runSelect()
+#14 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3703): Illuminate\Database\Query\Builder->Illuminate\Database\Query\{closure}()
+#15 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3114): Illuminate\Database\Query\Builder->onceWithColumns()
+#16 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/softnio/laravel-installer/src/Helpers/MigrationsHelper.php(29): Illuminate\Database\Query\Builder->get()
+#17 /home/aistwlcf/public_html/tokenlite/tokenlite_app/app/Exceptions/Handler.php(69): App\Exceptions\Handler->getExecutedMigrations()
+#18 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): App\Exceptions\Handler->render()
+#19 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#20 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#21 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#22 {main}
+
+Next Illuminate\Database\QueryException: SQLSTATE[HY000] [2002] Can't connect to server on '127.0.0.1' (115) (Connection: mysql, SQL: select * from `migrations`) in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php:825
+Stack trace:
+#0 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#1 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(398): Illuminate\Database\Connection->run()
+#2 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3130): Illuminate\Database\Connection->select()
+#3 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3115): Illuminate\Database\Query\Builder->runSelect()
+#4 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3703): Illuminate\Database\Query\Builder->Illuminate\Database\Query\{closure}()
+#5 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3114): Illuminate\Database\Query\Builder->onceWithColumns()
+#6 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/softnio/laravel-installer/src/Helpers/MigrationsHelper.php(29): Illuminate\Database\Query\Builder->get()
+#7 /home/aistwlcf/public_html/tokenlite/tokenlite_app/app/Exceptions/Handler.php(69): App\Exceptions\Handler->getExecutedMigrations()
+#8 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): App\Exceptions\Handler->render()
+#9 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#10 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#12 {main}
+  thrown in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 825
+[22-Sep-2025 08:29:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [2002] Can't connect to server on '127.0.0.1' (115) in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php:66
+Stack trace:
+#0 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(66): PDO->__construct()
+#1 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(44): Illuminate\Database\Connectors\Connector->createPdoConnection()
+#2 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php(24): Illuminate\Database\Connectors\Connector->createConnection()
+#3 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/ConnectionFactory.php(185): Illuminate\Database\Connectors\MySqlConnector->connect()
+#4 [internal function]: Illuminate\Database\Connectors\ConnectionFactory->Illuminate\Database\Connectors\{closure}()
+#5 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1231): call_user_func()
+#6 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1267): Illuminate\Database\Connection->getPdo()
+#7 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(512): Illuminate\Database\Connection->getReadPdo()
+#8 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(407): Illuminate\Database\Connection->getPdoForSelect()
+#9 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(812): Illuminate\Database\Connection->Illuminate\Database\{closure}()
+#10 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#11 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(398): Illuminate\Database\Connection->run()
+#12 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3130): Illuminate\Database\Connection->select()
+#13 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3115): Illuminate\Database\Query\Builder->runSelect()
+#14 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3703): Illuminate\Database\Query\Builder->Illuminate\Database\Query\{closure}()
+#15 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3114): Illuminate\Database\Query\Builder->onceWithColumns()
+#16 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/softnio/laravel-installer/src/Helpers/MigrationsHelper.php(29): Illuminate\Database\Query\Builder->get()
+#17 /home/aistwlcf/public_html/tokenlite/tokenlite_app/app/Exceptions/Handler.php(69): App\Exceptions\Handler->getExecutedMigrations()
+#18 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): App\Exceptions\Handler->render()
+#19 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#20 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#21 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#22 {main}
+
+Next Illuminate\Database\QueryException: SQLSTATE[HY000] [2002] Can't connect to server on '127.0.0.1' (115) (Connection: mysql, SQL: select * from `migrations`) in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php:825
+Stack trace:
+#0 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#1 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(398): Illuminate\Database\Connection->run()
+#2 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3130): Illuminate\Database\Connection->select()
+#3 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3115): Illuminate\Database\Query\Builder->runSelect()
+#4 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3703): Illuminate\Database\Query\Builder->Illuminate\Database\Query\{closure}()
+#5 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3114): Illuminate\Database\Query\Builder->onceWithColumns()
+#6 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/softnio/laravel-installer/src/Helpers/MigrationsHelper.php(29): Illuminate\Database\Query\Builder->get()
+#7 /home/aistwlcf/public_html/tokenlite/tokenlite_app/app/Exceptions/Handler.php(69): App\Exceptions\Handler->getExecutedMigrations()
+#8 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): App\Exceptions\Handler->render()
+#9 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#10 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#12 {main}
+  thrown in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 825
+[22-Sep-2025 08:46:39 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [2002] Can't connect to server on '127.0.0.1' (115) in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php:66
+Stack trace:
+#0 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(66): PDO->__construct()
+#1 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(44): Illuminate\Database\Connectors\Connector->createPdoConnection()
+#2 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php(24): Illuminate\Database\Connectors\Connector->createConnection()
+#3 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connectors/ConnectionFactory.php(185): Illuminate\Database\Connectors\MySqlConnector->connect()
+#4 [internal function]: Illuminate\Database\Connectors\ConnectionFactory->Illuminate\Database\Connectors\{closure}()
+#5 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1231): call_user_func()
+#6 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1267): Illuminate\Database\Connection->getPdo()
+#7 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(512): Illuminate\Database\Connection->getReadPdo()
+#8 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(407): Illuminate\Database\Connection->getPdoForSelect()
+#9 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(812): Illuminate\Database\Connection->Illuminate\Database\{closure}()
+#10 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#11 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(398): Illuminate\Database\Connection->run()
+#12 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3130): Illuminate\Database\Connection->select()
+#13 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3115): Illuminate\Database\Query\Builder->runSelect()
+#14 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3703): Illuminate\Database\Query\Builder->Illuminate\Database\Query\{closure}()
+#15 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3114): Illuminate\Database\Query\Builder->onceWithColumns()
+#16 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/softnio/laravel-installer/src/Helpers/MigrationsHelper.php(29): Illuminate\Database\Query\Builder->get()
+#17 /home/aistwlcf/public_html/tokenlite/tokenlite_app/app/Exceptions/Handler.php(69): App\Exceptions\Handler->getExecutedMigrations()
+#18 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): App\Exceptions\Handler->render()
+#19 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#20 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#21 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#22 {main}
+
+Next Illuminate\Database\QueryException: SQLSTATE[HY000] [2002] Can't connect to server on '127.0.0.1' (115) (Connection: mysql, SQL: select * from `migrations`) in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php:825
+Stack trace:
+#0 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#1 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(398): Illuminate\Database\Connection->run()
+#2 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3130): Illuminate\Database\Connection->select()
+#3 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3115): Illuminate\Database\Query\Builder->runSelect()
+#4 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3703): Illuminate\Database\Query\Builder->Illuminate\Database\Query\{closure}()
+#5 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3114): Illuminate\Database\Query\Builder->onceWithColumns()
+#6 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/softnio/laravel-installer/src/Helpers/MigrationsHelper.php(29): Illuminate\Database\Query\Builder->get()
+#7 /home/aistwlcf/public_html/tokenlite/tokenlite_app/app/Exceptions/Handler.php(69): App\Exceptions\Handler->getExecutedMigrations()
+#8 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(219): App\Exceptions\Handler->render()
+#9 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(196): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#10 /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#12 {main}
+  thrown in /home/aistwlcf/public_html/tokenlite/tokenlite_app/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 825
