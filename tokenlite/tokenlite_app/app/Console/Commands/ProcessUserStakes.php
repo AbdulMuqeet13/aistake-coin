@@ -9,6 +9,7 @@ use App\Helpers\TokenCalculate as TC;
 use Illuminate\Console\Command;
 use App\Models\UserStake;
 use Carbon\Carbon;
+use Illuminate\Support\Facades\Log;
 
 class ProcessUserStakes extends Command
 {
@@ -17,6 +18,8 @@ class ProcessUserStakes extends Command
 
     public function handle()
     {
+        Log::info('User Stakes Command Execution Started');
+
         $today = Carbon::today();
 
         $stakes = UserStake::with(['stake']) // stake relation contains profit_percentage
