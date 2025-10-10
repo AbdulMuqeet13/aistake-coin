@@ -28,12 +28,12 @@ class IcoStage extends Model
      */
     protected $fillable = [
         'name',
-        'start_date', 
-        'end_date', 
-        'total_tokens', 
-        'base_price', 
-        'display_mode', 
-        'min_purchase', 
+        'start_date',
+        'end_date',
+        'total_tokens',
+        'base_price',
+        'display_mode',
+        'min_purchase',
         'max_purchase',
         'soft_cap',
         'hard_cap',
@@ -49,7 +49,7 @@ class IcoStage extends Model
     {
         return $this->tnx_purchase()->where('status', 'pending')->sum('total_tokens');
     }
-    
+
     /**
      *
      * Relation with transactions
@@ -329,7 +329,7 @@ class IcoStage extends Model
         }
         return (!empty($stg)) ? $data['stage_'.$stg] : $data;
     }
-    
+
     /**
      *
      * Check the stage transaction

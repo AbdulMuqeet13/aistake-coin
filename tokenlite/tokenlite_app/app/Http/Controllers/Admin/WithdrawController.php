@@ -52,9 +52,9 @@ class WithdrawController extends Controller
             'bonus_on_base' => $trnx_data['bonus_on_base'],
             'bonus_on_token' => $trnx_data['bonus_on_token'],
             'total_bonus' => $trnx_data['total_bonus'],
-            'total_tokens' => $trnx_data['total_tokens'],
+            'total_tokens' => (- $trnx_data['total_tokens']),
             'stage' => active_stage()->id,
-            'user' => Auth::id(),
+            'user' => $request->user_id,
             'amount' => $trnx_data['amount'],
             'base_amount' => $trnx_data['base_price'],
             'base_currency' => $base_currency,
@@ -68,7 +68,7 @@ class WithdrawController extends Controller
             'added_by' => set_added_by('00'),
             'details' => __('Tokens Withdraw'),
             'extra' => '',
-            'status' => 'completed',
+            'status' => 'approved',
         ];
         $iid = Transaction::query()->insertGetId($save_data);
 
@@ -81,7 +81,7 @@ class WithdrawController extends Controller
             $transaction->save();
             $request->update(['status' => 'approved']);
 
-            IcoStage::token_add_to_account($transaction, 'sub');
+            IcoStage::token_add_to_account($transaction, '', 'sub');
         } else {
             $ret['msg'] = 'error';
             $ret['message'] = __('messages.trnx.manual.failed');

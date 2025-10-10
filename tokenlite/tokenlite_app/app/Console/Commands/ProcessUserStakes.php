@@ -9,7 +9,6 @@ use App\Helpers\TokenCalculate as TC;
 use Illuminate\Console\Command;
 use App\Models\UserStake;
 use Carbon\Carbon;
-use Illuminate\Support\Facades\Auth;
 
 class ProcessUserStakes extends Command
 {
@@ -20,7 +19,7 @@ class ProcessUserStakes extends Command
     {
         $today = Carbon::today();
 
-        $stakes = UserStake::with(['stake', 'user']) // stake relation contains profit_percentage
+        $stakes = UserStake::with(['stake']) // stake relation contains profit_percentage
         ->where('status', 1)
             ->whereDate('start_date', '<=', $today)
             ->get();
@@ -53,7 +52,6 @@ class ProcessUserStakes extends Command
                 $stake->last_profit_date = $today;
 
                 // If final cycle reached, mark as completed
-//                dd($stake->profit_cycles_done >= $months || $today->greaterThanOrEqualTo($end), $stake->profit_cycles_done, $months, $today->greaterThanOrEqualTo($end), $stake);
                 if ($stake->profit_cycles_done >= $months || $today->greaterThanOrEqualTo($end)) {
 
 //                    $request = WithdrawRequest::query()->findOrFail($id);
@@ -87,7 +85,7 @@ class ProcessUserStakes extends Command
                         'total_bonus' => $trnx_data['total_bonus'],
                         'total_tokens' => $trnx_data['total_tokens'],
                         'stage' => active_stage()->id,
-                        'user' => $stake->user->id,
+                        'user' => $stake->user_id,
                         'amount' => $trnx_data['amount'],
                         'base_amount' => $trnx_data['base_price'],
                         'base_currency' => $base_currency,
@@ -101,7 +99,7 @@ class ProcessUserStakes extends Command
                         'added_by' => set_added_by('00'),
                         'details' => __('messages.trnx.purchase_token'),
                         'extra' => '',
-                        'status' => 'completed',
+                        'status' => 'approved',
                     ];
                     $iid = Transaction::query()->insertGetId($save_data);
 
@@ -110,7 +108,7 @@ class ProcessUserStakes extends Command
                         $transaction->tnx_id = set_id($iid, 'trnx');
                         $transaction->save();
 
-                        IcoStage::token_add_to_account($transaction, 'add');
+                        IcoStage::token_add_to_account($transaction, '', 'add');
                     } else {
                         Transaction::where('id', $iid)->delete();
                     }

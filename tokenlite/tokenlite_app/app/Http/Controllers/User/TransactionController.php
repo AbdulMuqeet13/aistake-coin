@@ -34,7 +34,6 @@ class TransactionController extends Controller
         $trnxs = Transaction::where('user', Auth::id())
                     ->where('status', '!=', 'deleted')
                     ->where('status', '!=', 'new')
-                    ->whereNotIn('tnx_type', ['withdraw'])
                     ->orderBy('created_at', 'DESC')->get();
         $transfers = Transaction::get_by_own(['tnx_type' => 'transfer'])->get()->count();
         $referrals = Transaction::get_by_own(['tnx_type' => 'referral'])->get()->count();

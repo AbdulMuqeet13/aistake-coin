@@ -44,13 +44,13 @@ class TransactionController extends Controller
         } elseif ($status=='bonuses') {
             $trnxs = Transaction::whereNotIn('status', ['deleted', 'new'])->whereNotIn('tnx_type', ['withdraw'])->whereIn('tnx_type', ['referral', 'bonus'])->orderBy($order_by, $ordered)->paginate($per_page);
         } elseif ($status=='approved') {
-            $trnxs = Transaction::whereNotIn('status', ['deleted', 'new'])->whereNotIn('tnx_type', ['withdraw', 'bonus', 'referral'])->where('status', $status)->orderBy($order_by, $ordered)->paginate($per_page);
+            $trnxs = Transaction::whereNotIn('status', ['deleted', 'new'])->whereNotIn('tnx_type', ['bonus', 'referral'])->where('status', $status)->orderBy($order_by, $ordered)->paginate($per_page);
         } elseif ($status=='pending') {
             $trnxs = Transaction::whereNotIn('status', ['deleted', 'new'])->whereNotIn('tnx_type', ['withdraw'])->whereIn('status', [$status, 'onhold'])->orderBy($order_by, $ordered)->paginate($per_page);
         } elseif ($status!=null) {
-            $trnxs = Transaction::whereNotIn('status', ['deleted', 'new'])->whereNotIn('tnx_type', ['withdraw'])->where('status', $status)->orderBy($order_by, $ordered)->paginate($per_page);
+            $trnxs = Transaction::whereNotIn('status', ['deleted', 'new'])->where('status', $status)->orderBy($order_by, $ordered)->paginate($per_page);
         } else {
-            $trnxs = Transaction::whereNotIn('status', ['deleted', 'new'])->whereNotIn('tnx_type', ['withdraw'])->orderBy($order_by, $ordered)->paginate($per_page);
+            $trnxs = Transaction::whereNotIn('status', ['deleted', 'new'])->orderBy($order_by, $ordered)->paginate($per_page);
         }
 
         // Advance search v1.1.0
@@ -141,7 +141,7 @@ class TransactionController extends Controller
             } else {
                 $ret['msg'] = 'warning';
                 $ret['message'] = __('This transaction cannot be refunded as user might not have enough token balance.');
-                $user = $trnx->tnxUser()->first();  
+                $user = $trnx->tnxUser()->first();
                 $refund_balance = $trnx->total_tokens;
                 $user_tk_balance = $user->tokenBalance;
 
@@ -197,7 +197,7 @@ class TransactionController extends Controller
                         $trnx->tnxUser->notify((new TnxStatus($trnx, 'rejected-user')));
                     }
                     $ret['msg'] = 'success';
-                    $ret['message'] = __('messages.trnx.admin.canceled'); 
+                    $ret['message'] = __('messages.trnx.admin.canceled');
                 } catch (\Exception $e) {
                     $ret['errors'] = $e->getMessage();
                     $ret['msg'] = 'warning';

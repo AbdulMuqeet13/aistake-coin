@@ -57,7 +57,7 @@ class StakesController extends Controller
                 'stake_id' => $stakeOption->id,
                 'coins' => $validated['coins'],
                 'start_date' => Carbon::now(),
-                'end_date' => Carbon::now()->addMonths($stakeOption->months),
+                'end_date' => Carbon::now()->addMonths((int)$stakeOption->months),
             ]);
 
             DB::commit();
